@@ -1,0 +1,4 @@
+interface:
+  display_name: "OkraPDF Redact"
+  short_description: "Redact PDF PII with bbox JSON."
+  default_prompt: "Use $okrapdf-redact to detect sensitive fields in a PDF, emit normalized bbox coordinates, and produce a redacted copy."
